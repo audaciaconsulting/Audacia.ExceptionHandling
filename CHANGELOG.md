@@ -1,5 +1,13 @@
 ﻿# Changelog
 
+# 5.1.7 - 2026-12-29
+
+### Changed
+- Updated Microsoft.AspNetCore.Diagnostics to version 2.3.15.
+- Updated System.Text.Encodings.Web to version 10.0.16.
+- Updated Microsoft.Extensions.Logging to version 10.0.16.
+- Updated Microsoft.Extensions.Logging.Abstractions to version 10.0.16.
+
 # 5.1.6 - 2026-11-23
 
 ### Changed
